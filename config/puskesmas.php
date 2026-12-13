@@ -7,7 +7,7 @@ return [
     'kontak'  => env('PUSKESMAS_KONTAK', ''),
 
     // Link Google Drive untuk menu INFO KESEHATAN
-    'link_info_kesehatan' => env('PUSKESMAS_LINK_INFO', '#'),
+    'link_info_kesehatan' => env('PUSKESMAS_LINK_INFO', 'https://drive.google.com/drive/folders/1oUvcNdb52-7w5do7SewPleH6McaqZg67'),
 
     // Google Sheet berisi tab formulir, pertanyaan, interpretasi (ID atau link).
     // Dipakai oleh perintah: php artisan formulir:impor
