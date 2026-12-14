@@ -40,6 +40,11 @@
             <p>Kontak: {{ config('puskesmas.kontak') }}</p>
         @endif
         <p>Data Anda dijaga kerahasiaannya.</p>
+        <br>
+        <br>
+        <br>
+        <p>Kelompok PBG2B</p>
+        <p>Profesi Bidan UNAIR 2026</p>
     </footer>
 
 </body>
