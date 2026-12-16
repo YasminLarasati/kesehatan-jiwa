@@ -14,9 +14,9 @@ class PetugasBuat extends Command
 
     public function handle(): int
     {
-        $password = (string) $this->secret('Password (minimal 10 karakter, tidak terlihat saat diketik)');
+        $password = (string) $this->secret('Password (minimal 5 karakter, tidak terlihat saat diketik)');
 
-        if (mb_strlen($password) < 10) {
+        if (mb_strlen($password) < 5) {
             $this->error('Password terlalu pendek. Minimal 10 karakter.');
 
             return self::FAILURE;
