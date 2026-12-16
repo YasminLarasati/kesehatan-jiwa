@@ -26,7 +26,8 @@
 
     <header class="border-b-4 border-[color:var(--sage)] bg-[color:var(--deep)] text-[color:var(--soft)] shadow">
         <div class="mx-auto @yield('lebar', 'max-w-xl') px-4 py-4">
-            <p class="text-sm text-[color:var(--beige)]">Screening Kesehatan Jiwa Ibu</p>
+            <p class="text-sm text-[color:var(--beige)]">PENA JIWA</p>
+            <p class="text-sm text-[color:var(--beige)]">PBG2B Edukasi, Navigasi, dan Aksi Kesehatan Jiwa Warga</p>
             <h1 class="text-xl font-bold">{{ config('puskesmas.nama') }}</h1>
         </div>
     </header>
@@ -40,9 +41,7 @@
             <p>Kontak: {{ config('puskesmas.kontak') }}</p>
         @endif
         <p>Data Anda dijaga kerahasiaannya.</p>
-        <br>
-        <br>
-        <br>
+        <br><br><br><br><br><br><br><br><br><br><br>
         <p>Kelompok PBG2B</p>
         <p>Profesi Bidan UNAIR 2026</p>
     </footer>
